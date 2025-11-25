@@ -1,3 +1,2 @@
-class Album(val songs: List<Song>) {
-
+class Album(val songs: List<Song>): Music {
 }
