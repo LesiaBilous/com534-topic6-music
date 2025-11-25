@@ -8,16 +8,9 @@ fun main() {
     val single = Single(s1, s2)
     val album = Album(listOf(s2, s3, s4))
 
-    //List of Music - contains both Single and Album
-    val library: List<Music> = listOf(single, album)
+    val player = RecordPlayer()
 
-    library.forEach { item ->
-        println("Total playing time: ${item.getPlayingTime()} minutes")
-        println("Songs:")
-        item.getAllSongs().forEach{ song ->
-            println("- ${song.title} by ${song.artist}")
-        }
-
-    }
+    player.play(single)
+    player.play(album)
 
 }
